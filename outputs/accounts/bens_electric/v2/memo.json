@@ -1,0 +1,46 @@
+{
+  "account_id": "bens_electric",
+  "company_name": "Electric Solutions",
+  "business_hours": {
+    "days": [
+      "fri",
+      "friday",
+      "sun",
+      "thursday",
+      "mon",
+      "sat"
+    ],
+    "start": "6:00am",
+    "end": "6:00am",
+    "timezone": ""
+  },
+  "office_address": "",
+  "services_supported": [
+    "residential",
+    "commercial",
+    "service_calls",
+    "projects"
+  ],
+  "emergency_definition": [],
+  "emergency_routing_rules": {
+    "order": [],
+    "fallback": ""
+  },
+  "non_emergency_routing_rules": "",
+  "call_transfer_rules": {
+    "timeout_seconds": "30",
+    "retry_count": "",
+    "failure_message": ""
+  },
+  "integration_constraints": [
+    "Jobber CRM integration in progress"
+  ],
+  "after_hours_flow_summary": "Greet caller, confirm emergency status. If emergency, collect name, number, and address immediately and attempt transfer. If transfer fails, assure quick callback.",
+  "office_hours_flow_summary": "Greet caller, ask purpose, collect name and number, route or transfer call. If transfer fails, reassure caller and confirm follow-up.",
+  "questions_or_unknowns": [
+    "Emergency definitions not clearly specified in demo call."
+  ],
+  "notes": "",
+  "trial_plan": "3-month trial at $249/month for 500 call minutes",
+  "call_automation": "24/7 AI virtual receptionist required"
+}

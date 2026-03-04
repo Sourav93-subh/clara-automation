@@ -1,0 +1,13 @@
+{
+  "services_supported": [
+    "residential",
+    "commercial",
+    "service_calls",
+    "projects"
+  ],
+  "integration_constraints": [
+    "Jobber CRM integration in progress"
+  ],
+  "trial_plan": "3-month trial at $249/month for 500 call minutes",
+  "call_automation": "24/7 AI virtual receptionist required"
+}
